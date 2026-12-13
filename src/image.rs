@@ -1,7 +1,7 @@
 use std::fs;
 
 use anyhow::Result;
-use maud::{Markup, html};
+use maud::{Html, html};
 
 use crate::{
     color::Color,
@@ -13,7 +13,7 @@ use crate::{
 const WORKSPACE_ROOT: &str = env!("CARGO_MANIFEST_DIR");
 const OUTPUT_DIR: &str = "generated";
 
-pub struct LanguageImage(Markup);
+pub struct LanguageImage(Html);
 
 impl LanguageImage {
     const FILENAME: &str = "languages.svg";
@@ -94,7 +94,7 @@ impl LanguageImage {
     }
 }
 
-pub struct OverviewImage(Markup);
+pub struct OverviewImage(Html);
 
 impl OverviewImage {
     const FILENAME: &str = "overview.svg";
