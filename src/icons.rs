@@ -1,4 +1,4 @@
-use maud::{Markup, html};
+use maud::{Html, html};
 
 #[derive(Clone, Debug)]
 pub struct Octicon {
@@ -30,7 +30,7 @@ impl Octicon {
         }
     }
 
-    pub fn finalize(self) -> Markup {
+    pub fn finalize(self) -> Html {
         html! {
             svg class=[self.class]
                 style=[self.style]
